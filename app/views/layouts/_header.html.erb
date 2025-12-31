@@ -1,0 +1,32 @@
+<div class="site-mobile-menu site-navbar-target">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+<header class="site-navbar py-4" role="banner">
+  <div class="container">
+    <div class="d-flex align-items-center">
+      <div class="site-logo">
+        <a href="<%= root_url %>">
+          FOOTBALL LEAGUE
+        </a>
+      </div>
+      <div class="ml-auto">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu main-menu js-clone-nav mr-auto d-none d-lg-block">
+            <li class="<%= active_class(root_url) %>"><a href="<%= root_url %>" class="nav-link">Home</a></li>
+            <li class="<%= active_class(matches_url) %>"><a href="<%= matches_url %>" class="nav-link">Matches</a></li>
+            <li class="<%= active_class(table_url) %>"><a href="<%= table_url %>" class="nav-link">Table</a></li>
+            <li class="<%= active_class(contact_us_url) %>"><a href="<%= contact_us_url %>" class="nav-link">Contact Us</a></li>
+          </ul>
+        </nav>
+        <a href="#" class="d-inline-block d-lg-none site-menu-toggle js-menu-toggle text-black float-right text-white">
+          <span class="icon-menu h3 text-white"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
